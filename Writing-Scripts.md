@@ -21,6 +21,8 @@ You can (and should) provide metadata in your script. See
 * Use the ``gta_native`` module for access to all functions from the
   [native db](http://www.dev-c.com/nativedb/).
 
+You will get to the point where you need to poll for a requirement (e.g. waiting until the player has a weapon or something) that does not exist in the ``gta.requires`` module. Please, add your poll function(s) into the ``gta.requires`` module and make a pull request with your changes, so the whole community benefits from it!
+
 ## Asynchronous I/O
 Because each script is an asyncio co-routine, it is highly advised that you read
 [Develop with asyncio](https://docs.python.org/3/library/asyncio-dev.htm) before starting.
